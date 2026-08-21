@@ -137,20 +137,6 @@ The project can be improved in the future by:
 - Creating an interactive dashboard for easier exploration.
 - Building a system that recommends the best time to book a flight.
 
----
-
-## 10. Screenshots
-![Screenshot1](screenshots/screenshot1.png)
-
-![Screenshot2](screenshots/screenshot2.png)
-
-![Screenshot3](screenshots/screenshot3.png)
-
-![Screenshot4](screenshots/screenshot4.png)
-
-![Screenshot5](screenshots/screenshot5.png)
-
-
 
 ---
 
